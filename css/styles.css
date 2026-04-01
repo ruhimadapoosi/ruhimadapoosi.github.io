@@ -141,15 +141,10 @@ h1 {
 
 .homebtn img {
      clip-path: circle(50%);
-     width: 20vw;
+     width: 15vw;
 
 }
 
-@media (min-width: 1000px) {
- .homebtn img {
-  width: 200px;
- }
-}
 
 .homebtn:hover img {
     transform: scale(1.05);

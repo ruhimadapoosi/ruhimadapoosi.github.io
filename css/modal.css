@@ -76,3 +76,115 @@
   }
 }
 
+/*******CAROUSEL from chrome.dev modified ***********************************/
+.carousel {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  anchor-name: --carousel;
+ 
+overflow: hidden;
+
+  columns: 6;
+  block-size: 32vw;
+  text-align: center;
+
+  &::column {
+    scroll-snap-align: center;
+  }
+}
+
+.carousel2 {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  anchor-name: --carousel2;
+ 
+  overflow: hidden;
+
+  columns: 6;
+  block-size: 33vw;
+  text-align: center;
+  &::column {
+    scroll-snap-align: center;
+  }
+}
+
+.carousel3 {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  anchor-name: --carousel3;
+ 
+  overflow: hidden;
+
+  columns: 7;
+  block-size: 33vw;
+  text-align: center;
+
+  &::column {
+    scroll-snap-align: center;
+  }
+}
+
+.carousel--scroll-buttons{
+  &::scroll-button(*) {
+    position: fixed;
+    position-anchor: --carousel;
+    position-visibility: always;
+    font-family: "Material Symbols Outlined";
+    background-color: #FFE072;
+  border-style: none;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-block;
+  padding: 10px 16px;
+  text-align: center;
+  }
+
+  &::scroll-button(right) {
+    position-area: inline-end center;
+    content: '→' / 'Next';
+  }
+  &::scroll-button(left) {
+    position-area: inline-start center;
+    content: '←' / 'Previous';
+  }
+
+
+  &::scroll-button(right):hover {
+  transform: scale(1.05);  
+  }
+    &::scroll-button(left):hover {
+  transform: scale(1.05);  
+  }
+
+  
+  &::scroll-button(right):active {
+    background-color: #98678E;
+  }
+    &::scroll-button(left):active {
+    background-color: #98678E;
+  }
+  
+}
+
+/* .carousel2.carousel--scroll-buttons {
+  &::scroll-button(*) {
+    position-anchor: --carousel2;
+  }
+} */
+
+
+.caroImg {
+  height: 30vw;
+}
+
+.carousel2 .caroImg {
+  max-height:29vw;
+}
+
+.caroImg:hover {
+  scale: 1.03;
+}
+
