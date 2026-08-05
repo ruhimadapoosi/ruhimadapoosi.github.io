@@ -127,6 +127,23 @@ overflow: hidden;
   }
 }
 
+.carousel4 {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  anchor-name: --carousel3;
+ 
+  overflow: hidden;
+
+  columns: 3;
+  block-size: 33vw;
+  text-align: center;
+
+  &::column {
+    scroll-snap-align: center;
+  }
+}
+
 .carousel--scroll-buttons{
   &::scroll-button(*) {
     position: fixed;
