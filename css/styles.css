@@ -142,6 +142,7 @@ h1 {
 .homebtn img {
      clip-path: circle(50%);
      width: 15vw;
+     
 
 }
 
@@ -172,9 +173,13 @@ h1 {
   text-align: center; 
   font-family: "Jua", serif;
   color: #98678E;
-  /* cursor: url('../cursor2.png'),auto;   */
+  
+/* 
+  cursor: url('../cursor.png'), pointer;
+  cursor: url('../cursor2.png'), auto;   */
 
 }
+
 
 
 .flex-container {
@@ -380,6 +385,13 @@ video {
 
 .fa-instagram {
   background: #D4215C;
+  color: white;
+  padding: 3px;
+  text-decoration: none;
+}
+
+.fa-youtube {
+  background: #d42121;
   color: white;
   padding: 3px;
   text-decoration: none;
